@@ -1,7 +1,7 @@
-# HXR Jam for Ableton Live 11 - v0.9
+# HXR Jam for Ableton Live 11 - v1.0
 
 Maschine Jam controller script for Ableton Live 11 hacked by Haxor.
-Note: This is unofficial script and author has no connection to Native Instrumets. Script is provided as is without support or warranty and users install and use it with their own responsibility.
+Note: This is unofficial script and author has no connection to Native Instruments. Script is provided as is without support or warranty and users install and use it with their own responsibility.
 
 # Installation
 
@@ -90,7 +90,7 @@ TODO Copy files + _NativeInstruments_ folders etc
 
 [`CONTROL`]
 	Select to control the Device Parameters for selected track.
-	Press `CONTROL` again to select focus for groupped device.
+	Press `CONTROL` again to select focus for grouped device.
 	Press `SHIFT` + `CONTROL` to select focus for parent group device.
 	Press `CONTROL` + `Navigation LEFT/RIGHT` to move between devices.
 
@@ -134,7 +134,7 @@ TODO Copy files + _NativeInstruments_ folders etc
 	Press `SHIFT` + `<|` to Enable/Disable metronome.
 
 [` |> `]
-	When controlling Device Parameters moves to next page of parameters mappend to the `TouchStrips`
+	When controlling Device Parameters moves to next page of parameters mapped to the `TouchStrips`
 	Press `SHIFT` + `|>` to Enable/Disable Loop.
 
 [`TEMPO`]
